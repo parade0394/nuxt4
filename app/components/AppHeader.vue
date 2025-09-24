@@ -1,15 +1,15 @@
 <template>
   <header class="fixed top-0 left-0 right-0 z-50">
-    <div class="flex items-center justify-center px-6 py-4">
-      <nav class="bg-white/80 backdrop-blur-md rounded-full px-8 py-3 shadow-lg border border-gray-200/50">
-        <div class="flex items-center space-x-8">
-          <!-- Logo -->
-          <div class="flex items-center">
-            <img src="/assets/img/logo_header.svg" alt="LARK AI" class="h-8 w-auto" />
-          </div>
-          
-          <!-- Navigation Links -->
-          <div class="hidden md:flex items-center space-x-6">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <!-- Left: Logo -->
+        <div class="flex items-center">
+          <img src="/assets/img/logo_header.svg" alt="LARK AI" class="h-8 w-auto" />
+        </div>
+        
+        <!-- Center: Navigation Links -->
+        <nav class="hidden md:flex bg-white/80 backdrop-blur-md rounded-full px-8 py-3 shadow-lg border border-gray-200/50">
+          <div class="flex items-center space-x-6">
             <a 
               v-for="item in navItems" 
               :key="item.id"
@@ -20,8 +20,10 @@
               {{ item.label }}
             </a>
           </div>
-          
-          <!-- CTA Button -->
+        </nav>
+        
+        <!-- Right: CTA Button -->
+        <div class="flex items-center">
           <UButton 
             color="primary" 
             variant="solid" 
@@ -42,7 +44,7 @@
             <Icon name="lucide:menu" class="w-5 h-5" />
           </UButton>
         </div>
-      </nav>
+      </div>
     </div>
     
     <!-- Mobile Menu -->
@@ -74,23 +76,23 @@
 </template>
 
 <script setup>
-const isMobileMenuOpen = ref(false)
+const isMobileMenuOpen = ref(false);
 
 const navItems = [
-  { id: 'home', label: 'Home' },
-  { id: 'features', label: 'Features' },
-  { id: 'business', label: 'Business' },
-  { id: 'contact', label: 'Contact' }
-]
+  { id: "home", label: "Home" },
+  { id: "features", label: "Features" },
+  { id: "business", label: "Business" },
+  { id: "contact", label: "Contact" },
+];
 
 const toggleMobileMenu = () => {
-  isMobileMenuOpen.value = !isMobileMenuOpen.value
-}
+  isMobileMenuOpen.value = !isMobileMenuOpen.value;
+};
 
 const scrollToSection = (sectionId) => {
-  const element = document.getElementById(sectionId)
+  const element = document.getElementById(sectionId);
   if (element) {
-    element.scrollIntoView({ behavior: 'smooth' })
+    element.scrollIntoView({ behavior: "smooth" });
   }
-}
+};
 </script>

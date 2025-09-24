@@ -1,2 +1,15 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
+@theme {
+  --color-brand-50: #f5f1ff;
+  --color-brand-100: #ede5ff;
+  --color-brand-200: #ddd0ff;
+  --color-brand-300: #c4abff;
+  --color-brand-400: #a67dff;
+  --color-brand-500: #9e6efc;
+  --color-brand-600: #8b4cf2;
+  --color-brand-700: #7a3ade;
+  --color-brand-800: #6631ba;
+  --color-brand-900: #542a98;
+  --color-brand-950: #331866;
+}

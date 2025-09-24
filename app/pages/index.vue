@@ -5,125 +5,64 @@
 
     <!-- Hero Section -->
     <section
-      id="home"
-      class="relative min-h-screen bg-gradient-to-br from-purple-50 via-blue-50 to-indigo-100 flex items-center justify-center pt-20"
+      id="hero"
+      class="relative min-h-screen flex flex-col justify-center items-center text-center px-6"
     >
-      <!-- Background Image -->
-      <div class="absolute inset-0 z-0">
-        <img
-          src="/assets/img/home_banner.png"
-          alt="Background"
-          class="w-full h-full object-cover opacity-30"
-        />
-      </div>
+      <!-- Background -->
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-purple-50 via-white to-blue-50"
+      />
 
-      <div class="relative z-10 max-w-7xl mx-auto px-6 text-center">
-        <div class="max-w-4xl mx-auto">
+      <!-- Content -->
+      <div class="relative z-10 max-w-4xl mx-auto">
+        <!-- Hero Text -->
+        <div class="mb-12">
           <h1
             class="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight"
           >
-            AI-Powered Accounting for Global
-            <span class="text-primary-500">Businesses</span>
+            AI-Powered
+            <span class="text-primary-500">Accounting</span>
+            <br />
+            for Modern Business
           </h1>
-
           <p
             class="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto leading-relaxed"
           >
-            Streamline your accounting processes with our intelligent AI
-            solutions. Designed for modern businesses that need accuracy,
-            efficiency, and global compliance.
+            Transform your financial operations with intelligent automation,
+            real-time insights, and seamless integration across all your
+            business systems.
           </p>
-
-          <div
-            class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12"
-          >
-            <UButton
-              color="primary"
-              variant="solid"
-              size="xl"
-              class="px-8 py-4 text-lg font-semibold"
-            >
-              Get Started
-            </UButton>
-            <UButton
-              color="gray"
-              variant="outline"
-              size="xl"
-              class="px-8 py-4 text-lg font-semibold"
-            >
-              Watch Demo
-            </UButton>
-          </div>
         </div>
 
-        <!-- Dashboard Preview -->
-        <div class="max-w-6xl mx-auto mt-16">
-          <div
-            class="bg-white rounded-2xl shadow-2xl border border-gray-200/50 overflow-hidden"
+        <!-- CTA Buttons -->
+        <div
+          class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16"
+        >
+          <UButton
+            color="primary"
+            variant="solid"
+            size="xl"
+            class="px-8 py-4 text-lg font-semibold"
           >
-            <div class="bg-gray-50 px-6 py-4 border-b border-gray-200">
-              <div class="flex items-center space-x-2">
-                <div class="w-3 h-3 bg-red-400 rounded-full" />
-                <div class="w-3 h-3 bg-yellow-400 rounded-full" />
-                <div class="w-3 h-3 bg-green-400 rounded-full" />
-              </div>
-            </div>
-            <div class="p-8">
-              <!-- Dashboard Content Placeholder -->
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-                <div
-                  class="bg-gradient-to-r from-blue-500 to-blue-600 rounded-lg p-6 text-white"
-                >
-                  <div class="text-sm opacity-80 mb-2">Total Revenue</div>
-                  <div class="text-3xl font-bold">$45.2K</div>
-                </div>
-                <div
-                  class="bg-gradient-to-r from-green-500 to-green-600 rounded-lg p-6 text-white"
-                >
-                  <div class="text-sm opacity-80 mb-2">Expenses</div>
-                  <div class="text-3xl font-bold">$12.8K</div>
-                </div>
-                <div
-                  class="bg-gradient-to-r from-purple-500 to-purple-600 rounded-lg p-6 text-white"
-                >
-                  <div class="text-sm opacity-80 mb-2">Net Profit</div>
-                  <div class="text-3xl font-bold">$32.4K</div>
-                </div>
-              </div>
+            Get Started
+          </UButton>
+          <UButton
+            color="gray"
+            variant="outline"
+            size="xl"
+            class="px-8 py-4 text-lg font-semibold"
+          >
+            Watch Demo
+          </UButton>
+        </div>
 
-              <!-- Table Preview -->
-              <div class="bg-gray-50 rounded-lg p-6">
-                <div
-                  class="grid grid-cols-4 gap-4 text-sm font-medium text-gray-600 mb-4"
-                >
-                  <div>Transaction</div>
-                  <div>Date</div>
-                  <div>Category</div>
-                  <div>Amount</div>
-                </div>
-                <div class="space-y-3">
-                  <div class="grid grid-cols-4 gap-4 text-sm">
-                    <div>Office Supplies</div>
-                    <div>Jan 15, 2024</div>
-                    <div>Expenses</div>
-                    <div class="text-red-600">-$245.00</div>
-                  </div>
-                  <div class="grid grid-cols-4 gap-4 text-sm">
-                    <div>Client Payment</div>
-                    <div>Jan 14, 2024</div>
-                    <div>Revenue</div>
-                    <div class="text-green-600">+$2,500.00</div>
-                  </div>
-                  <div class="grid grid-cols-4 gap-4 text-sm">
-                    <div>Software License</div>
-                    <div>Jan 13, 2024</div>
-                    <div>Expenses</div>
-                    <div class="text-red-600">-$99.00</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <!-- Banner Image -->
+        <div class="flex justify-center">
+          <img
+            src="/assets/img/home_banner.png"
+            alt="LARK AI Dashboard"
+            class="max-w-full h-auto rounded-lg shadow-2xl"
+          />
         </div>
       </div>
     </section>
