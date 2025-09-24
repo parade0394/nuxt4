@@ -1,0 +1,11 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="14.7148" width="48" height="48" rx="10" transform="rotate(18 14.7148 0)" fill="#9E6EFC" fill-opacity="0.3"/>
+<rect x="6" y="6" width="48" height="48" rx="10" fill="#9E6EFC"/>
+<path d="M29 22V28C29 29.1046 26.9853 30 24.5 30C22.0147 30 20 29.1046 20 28V22" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M29 25C29 26.1046 26.9853 27 24.5 27C22.0147 27 20 26.1046 20 25" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M29 22C29 23.1046 26.9853 24 24.5 24C22.0147 24 20 23.1046 20 22C20 20.8954 22.0147 20 24.5 20C26.9853 20 29 20.8954 29 22Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M34 21H37C38.1046 21 39 21.8954 39 23V26" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M26 39H23C21.8954 39 21 38.1046 21 37V34" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M35.5 35C36.8807 35 38 33.8807 38 32.5C38 31.1193 36.8807 30 35.5 30C34.1193 30 33 31.1193 33 32.5C33 33.8807 34.1193 35 35.5 35Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M40 40H31C31 37.5147 33.0147 35.5 35.5 35.5C37.9853 35.5 40 37.5147 40 40Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="bevel"/>
+</svg>
